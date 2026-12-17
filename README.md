@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Hassan
 
-<!--
-**TheDelver/TheDelver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student interested in cybersecurity & app developing.
 
-Here are some ideas to get you started:
+- Currently building a screenshot management program
+- Learning social engineering attacks ,& how to defend against them
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- Java , Python , C
+- Network security 
+- Linux , OS engineering
+
+### Projects
+- [Linux-Kernel-Module](https://github.com/TheDelver/linux-kernel-module)
+- [Delver-Planner](https://github.com/TheDelver/DelverPlanner)
+- [Laptop-Check](https://github.com/TheDelver/Delver-LaptopCheck)
+
+### Contact
+- Email : hassanthedelver@gmail.com
+- LinkedIn : https://www.linkedin.com/in/hassan-salari-8596aa438?utm_source=share_via&utm_content=profile&utm_medium=member_android
